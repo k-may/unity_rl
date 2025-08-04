@@ -1,0 +1,29 @@
+{
+    "RollerBall": {
+        "checkpoints": [
+            {
+                "steps": 9644,
+                "file_path": "results\\RollerBall\\RollerBall\\RollerBall-9644.onnx",
+                "reward": 1.0,
+                "creation_time": 1754058495.286265,
+                "auxillary_file_paths": [
+                    "results\\RollerBall\\RollerBall\\RollerBall-9644.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 9644,
+            "file_path": "results\\RollerBall\\RollerBall.onnx",
+            "reward": 1.0,
+            "creation_time": 1754058495.286265,
+            "auxillary_file_paths": [
+                "results\\RollerBall\\RollerBall\\RollerBall-9644.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
